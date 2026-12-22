@@ -110,4 +110,3 @@ show("home");
 </script>
 </body>
 </html>
-  Add MindVault first version.
